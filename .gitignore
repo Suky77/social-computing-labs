@@ -1,0 +1,30 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# ===== 环境变量（含 API Key，勿提交）=====
+.env
+.env.*
+!.env.example
+
+# ===== IDE =====
+.vscode/
+.idea/
+*.swp
+
+# ===== 数据 / 大文件（不入库）=====
+data/
+outputs/
+*.csv
+*.tsv
+*.zip
+*.rar
+*.7z
+
+# ===== 系统 =====
+Thumbs.db
+desktop.ini
+.DS_Store
