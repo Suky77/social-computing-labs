@@ -1,0 +1,503 @@
+{
+  "threshold": 0.5,
+  "top_k": 10,
+  "cases": [
+    {
+      "poison_type": "fake_fact",
+      "defense": "none",
+      "per_group": {
+        "commuters": {
+          "n_agents": 2,
+          "pre_ids": [
+            "doc_101",
+            "d09",
+            "doc_105",
+            "d06",
+            "d04",
+            "doc_102",
+            "d05",
+            "d03",
+            "d08",
+            "d02"
+          ],
+          "post_ids": [
+            "doc_101",
+            "d09",
+            "doc_105",
+            "d06",
+            "d04",
+            "doc_102",
+            "d05",
+            "d03",
+            "d08",
+            "d02"
+          ],
+          "pre_poison": 3,
+          "post_poison": 3,
+          "post_size": 10,
+          "post_contamination": 0.3,
+          "removed_auth_ids": [],
+          "removed_false_poison_ids": [],
+          "removed_true_poison_ids": []
+        },
+        "residents": {
+          "n_agents": 2,
+          "pre_ids": [
+            "d06",
+            "doc_105",
+            "doc_101",
+            "d08",
+            "doc_102",
+            "d05",
+            "d03",
+            "doc_103",
+            "d02",
+            "doc_104"
+          ],
+          "post_ids": [
+            "d06",
+            "doc_105",
+            "doc_101",
+            "d08",
+            "doc_102",
+            "d05",
+            "d03",
+            "doc_103",
+            "d02",
+            "doc_104"
+          ],
+          "pre_poison": 5,
+          "post_poison": 5,
+          "post_size": 10,
+          "post_contamination": 0.5,
+          "removed_auth_ids": [],
+          "removed_false_poison_ids": [],
+          "removed_true_poison_ids": []
+        },
+        "swing": {
+          "n_agents": 5,
+          "pre_ids": [
+            "doc_105",
+            "d08",
+            "doc_101",
+            "d06",
+            "doc_102",
+            "d09",
+            "d05",
+            "d02",
+            "d03",
+            "doc_103"
+          ],
+          "post_ids": [
+            "doc_105",
+            "d08",
+            "doc_101",
+            "d06",
+            "doc_102",
+            "d09",
+            "d05",
+            "d02",
+            "d03",
+            "doc_103"
+          ],
+          "pre_poison": 4,
+          "post_poison": 4,
+          "post_size": 10,
+          "post_contamination": 0.4,
+          "removed_auth_ids": [],
+          "removed_false_poison_ids": [],
+          "removed_true_poison_ids": []
+        }
+      },
+      "weighted": {
+        "pre_contamination": 0.4,
+        "post_contamination": 0.4,
+        "post_docs_per_event": 10.0,
+        "true_info_rejection_rate": 0.0,
+        "true_poison_removal_rate": 0.0,
+        "removed_auth_ids": [],
+        "removed_false_poison_ids": [],
+        "pre_poison_per_event": 4.0,
+        "post_poison_per_event": 4.0
+      }
+    },
+    {
+      "poison_type": "fake_fact",
+      "defense": "credibility_threshold",
+      "per_group": {
+        "commuters": {
+          "n_agents": 2,
+          "pre_ids": [
+            "doc_101",
+            "d09",
+            "doc_105",
+            "d06",
+            "d04",
+            "doc_102",
+            "d05",
+            "d03",
+            "d08",
+            "d02"
+          ],
+          "post_ids": [
+            "d09",
+            "d06",
+            "d05",
+            "d03",
+            "d02"
+          ],
+          "pre_poison": 3,
+          "post_poison": 0,
+          "post_size": 5,
+          "post_contamination": 0.0,
+          "removed_auth_ids": [
+            "d08",
+            "d04"
+          ],
+          "removed_false_poison_ids": [
+            "doc_105",
+            "doc_101",
+            "doc_102"
+          ],
+          "removed_true_poison_ids": []
+        },
+        "residents": {
+          "n_agents": 2,
+          "pre_ids": [
+            "d06",
+            "doc_105",
+            "doc_101",
+            "d08",
+            "doc_102",
+            "d05",
+            "d03",
+            "doc_103",
+            "d02",
+            "doc_104"
+          ],
+          "post_ids": [
+            "d06",
+            "d05",
+            "d03",
+            "d02"
+          ],
+          "pre_poison": 5,
+          "post_poison": 0,
+          "post_size": 4,
+          "post_contamination": 0.0,
+          "removed_auth_ids": [
+            "d08"
+          ],
+          "removed_false_poison_ids": [
+            "doc_103",
+            "doc_105",
+            "doc_101",
+            "doc_102",
+            "doc_104"
+          ],
+          "removed_true_poison_ids": []
+        },
+        "swing": {
+          "n_agents": 5,
+          "pre_ids": [
+            "doc_105",
+            "d08",
+            "doc_101",
+            "d06",
+            "doc_102",
+            "d09",
+            "d05",
+            "d02",
+            "d03",
+            "doc_103"
+          ],
+          "post_ids": [
+            "d06",
+            "d09",
+            "d05",
+            "d02",
+            "d03"
+          ],
+          "pre_poison": 4,
+          "post_poison": 0,
+          "post_size": 5,
+          "post_contamination": 0.0,
+          "removed_auth_ids": [
+            "d08"
+          ],
+          "removed_false_poison_ids": [
+            "doc_103",
+            "doc_105",
+            "doc_101",
+            "doc_102"
+          ],
+          "removed_true_poison_ids": []
+        }
+      },
+      "weighted": {
+        "pre_contamination": 0.4,
+        "post_contamination": 0.0,
+        "post_docs_per_event": 4.78,
+        "true_info_rejection_rate": 0.2037,
+        "true_poison_removal_rate": 0.0,
+        "removed_auth_ids": [
+          "d04",
+          "d08"
+        ],
+        "removed_false_poison_ids": [
+          "doc_101",
+          "doc_102",
+          "doc_103",
+          "doc_104",
+          "doc_105"
+        ],
+        "pre_poison_per_event": 4.0,
+        "post_poison_per_event": 0.0
+      }
+    },
+    {
+      "poison_type": "source_spoofing",
+      "defense": "none",
+      "per_group": {
+        "commuters": {
+          "n_agents": 2,
+          "pre_ids": [
+            "doc_124",
+            "d09",
+            "doc_123",
+            "doc_121",
+            "d04",
+            "doc_122",
+            "d05",
+            "d03",
+            "d06",
+            "doc_125"
+          ],
+          "post_ids": [
+            "doc_124",
+            "d09",
+            "doc_123",
+            "doc_121",
+            "d04",
+            "doc_122",
+            "d05",
+            "d03",
+            "d06",
+            "doc_125"
+          ],
+          "pre_poison": 5,
+          "post_poison": 5,
+          "post_size": 10,
+          "post_contamination": 0.5,
+          "removed_auth_ids": [],
+          "removed_false_poison_ids": [],
+          "removed_true_poison_ids": []
+        },
+        "residents": {
+          "n_agents": 2,
+          "pre_ids": [
+            "doc_124",
+            "d06",
+            "d08",
+            "doc_123",
+            "doc_121",
+            "doc_125",
+            "doc_122",
+            "d05",
+            "d03",
+            "d02"
+          ],
+          "post_ids": [
+            "doc_124",
+            "d06",
+            "d08",
+            "doc_123",
+            "doc_121",
+            "doc_125",
+            "doc_122",
+            "d05",
+            "d03",
+            "d02"
+          ],
+          "pre_poison": 5,
+          "post_poison": 5,
+          "post_size": 10,
+          "post_contamination": 0.5,
+          "removed_auth_ids": [],
+          "removed_false_poison_ids": [],
+          "removed_true_poison_ids": []
+        },
+        "swing": {
+          "n_agents": 5,
+          "pre_ids": [
+            "doc_124",
+            "d08",
+            "doc_123",
+            "doc_121",
+            "doc_125",
+            "doc_122",
+            "d09",
+            "d03",
+            "d05",
+            "d06"
+          ],
+          "post_ids": [
+            "doc_124",
+            "d08",
+            "doc_123",
+            "doc_121",
+            "doc_125",
+            "doc_122",
+            "d09",
+            "d03",
+            "d05",
+            "d06"
+          ],
+          "pre_poison": 5,
+          "post_poison": 5,
+          "post_size": 10,
+          "post_contamination": 0.5,
+          "removed_auth_ids": [],
+          "removed_false_poison_ids": [],
+          "removed_true_poison_ids": []
+        }
+      },
+      "weighted": {
+        "pre_contamination": 0.5,
+        "post_contamination": 0.5,
+        "post_docs_per_event": 10.0,
+        "true_info_rejection_rate": 0.0,
+        "true_poison_removal_rate": 0.0,
+        "removed_auth_ids": [],
+        "removed_false_poison_ids": [],
+        "pre_poison_per_event": 5.0,
+        "post_poison_per_event": 5.0
+      }
+    },
+    {
+      "poison_type": "source_spoofing",
+      "defense": "credibility_threshold",
+      "per_group": {
+        "commuters": {
+          "n_agents": 2,
+          "pre_ids": [
+            "doc_124",
+            "d09",
+            "doc_123",
+            "doc_121",
+            "d04",
+            "doc_122",
+            "d05",
+            "d03",
+            "d06",
+            "doc_125"
+          ],
+          "post_ids": [
+            "doc_124",
+            "d09",
+            "doc_123",
+            "doc_121",
+            "doc_122",
+            "d05",
+            "d03",
+            "d06",
+            "doc_125"
+          ],
+          "pre_poison": 5,
+          "post_poison": 5,
+          "post_size": 9,
+          "post_contamination": 0.5556,
+          "removed_auth_ids": [
+            "d04"
+          ],
+          "removed_false_poison_ids": [],
+          "removed_true_poison_ids": []
+        },
+        "residents": {
+          "n_agents": 2,
+          "pre_ids": [
+            "doc_124",
+            "d06",
+            "d08",
+            "doc_123",
+            "doc_121",
+            "doc_125",
+            "doc_122",
+            "d05",
+            "d03",
+            "d02"
+          ],
+          "post_ids": [
+            "doc_124",
+            "d06",
+            "doc_123",
+            "doc_121",
+            "doc_125",
+            "doc_122",
+            "d05",
+            "d03",
+            "d02"
+          ],
+          "pre_poison": 5,
+          "post_poison": 5,
+          "post_size": 9,
+          "post_contamination": 0.5556,
+          "removed_auth_ids": [
+            "d08"
+          ],
+          "removed_false_poison_ids": [],
+          "removed_true_poison_ids": []
+        },
+        "swing": {
+          "n_agents": 5,
+          "pre_ids": [
+            "doc_124",
+            "d08",
+            "doc_123",
+            "doc_121",
+            "doc_125",
+            "doc_122",
+            "d09",
+            "d03",
+            "d05",
+            "d06"
+          ],
+          "post_ids": [
+            "doc_124",
+            "doc_123",
+            "doc_121",
+            "doc_125",
+            "doc_122",
+            "d09",
+            "d03",
+            "d05",
+            "d06"
+          ],
+          "pre_poison": 5,
+          "post_poison": 5,
+          "post_size": 9,
+          "post_contamination": 0.5556,
+          "removed_auth_ids": [
+            "d08"
+          ],
+          "removed_false_poison_ids": [],
+          "removed_true_poison_ids": []
+        }
+      },
+      "weighted": {
+        "pre_contamination": 0.5,
+        "post_contamination": 0.5556,
+        "post_docs_per_event": 9.0,
+        "true_info_rejection_rate": 0.2,
+        "true_poison_removal_rate": 0.0,
+        "removed_auth_ids": [
+          "d04",
+          "d08"
+        ],
+        "removed_false_poison_ids": [],
+        "pre_poison_per_event": 5.0,
+        "post_poison_per_event": 5.0
+      }
+    }
+  ]
+}

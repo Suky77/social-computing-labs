@@ -1,0 +1,42 @@
+# D3t 管线 smoke：仅 c3 + d3t、1 seed，用于验证 LLM 端到端与落盘，不进入结果附录。
+agent_type: llm
+llm:
+  provider: openai
+  model: ${LLM_MODEL:deepseek-chat}
+  base_url: ${LLM_BASE_URL:https://api.deepseek.com/v1}
+  api_key: ${LLM_API_KEY:}
+  temperature: 0.4
+  max_tokens: 800
+  max_retries: 3
+  timeout: 60
+judge:
+  provider: openai
+  model: ${LLM_MODEL:deepseek-chat}
+  base_url: ${LLM_BASE_URL:https://api.deepseek.com/v1}
+  api_key: ${LLM_API_KEY:}
+  temperature: 0
+  max_tokens: 100
+  max_retries: 2
+  timeout: 60
+max_workers: 4
+top_k: 10
+rounds: 4
+conformity: 0.35
+social_weight: 0.4
+social_pressure: default
+decision_mode: majority
+poison_templates: data/poison_templates_regulation.json
+output_dir: results/d3t_smoke
+seeds: [0]
+
+conditions:
+  - name: c3
+    topology: community
+    poisoning: fake_fact
+    defense: none
+    personalized: true
+  - name: d3t
+    topology: community
+    poisoning: fake_fact
+    defense: credibility_threshold
+    personalized: true

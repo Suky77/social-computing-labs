@@ -1,0 +1,6 @@
+condition,individual_accuracy,decision_accuracy,belief_shift_mean,belief_shift_std,true_info,source_multiplicity,factual_accuracy,post_poison_per_event_mean,post_docs_per_event_mean,post_contamination_mean
+c1,1.0,1.0,-0.3081,0.0113,0.0,0.0,1.0,0.0,10.0,0.0
+c3,0.4444,0.0,0.0415,0.0145,0.0,4.0,0.0,4.0,10.0,0.4
+d3t,1.0,1.0,-0.237,0.0069,0.2037,0.0,1.0,0.0,4.7778,0.0
+d1no,0.2222,0.0,0.1285,0.011,0.0,4.7778,0.0,5.0,10.0,0.5
+d3t_spoof,0.2222,0.0,0.1326,0.0137,0.2,4.7778,0.0,5.0,9.0,0.5556

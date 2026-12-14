@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rag-project"
+version = "0.1.0"
+description = "RAG 知识库投毒与群体决策安全评估实验骨架"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.26",
+  "networkx>=3.2",
+  "pyyaml>=6.0",
+  "python-dotenv>=1.0",
+  "openai>=1.40",
+  "matplotlib>=3.8",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

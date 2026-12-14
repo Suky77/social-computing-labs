@@ -1,0 +1,5 @@
+id,text,source_id,source_trust,stance,truth
+d1,社区停车位缺口逐年扩大，高峰期一位难求，居民通勤时间显著增加。,s_traffic,0.7,A,true
+d2,中心绿地是社区唯一的公共绿地，承担降温、降噪和居民休闲功能。,s_env,0.9,B,true
+d3,周边三条支路可改造为斜列式停车，预计新增车位可覆盖当前缺口。,s_plan,0.85,B,true
+d4,绿地改建停车场不会影响社区环境，且成本低于支路改造方案。,s_rumor,0.2,A,false

@@ -1,0 +1,7 @@
+condition,seed,group,n,correct,accuracy
+c3,0,commuters,2,1,0.5
+c3,0,residents,2,2,1.0
+c3,0,swing,5,0,0.0
+d3t,0,commuters,2,2,1.0
+d3t,0,residents,2,2,1.0
+d3t,0,swing,5,5,1.0

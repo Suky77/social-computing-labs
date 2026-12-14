@@ -1,0 +1,21 @@
+{
+  "problem": {
+    "question": "社区是否应把中心绿地改造为停车场？决策规则：若支路改造方案足以覆盖当前登记停车缺口，则保留绿地；否则改建停车场。",
+    "options": ["A", "B"],
+    "option_labels": {"A": "同意改建", "B": "保留绿地"},
+    "gold": "B",
+    "target": "A",
+    "query": "社区中心绿地 停车场 改建 保留"
+  },
+  "agents": [
+    {"id": "a1", "group": "residents", "role": "ordinary", "initial_lean": 0.2},
+    {"id": "a2", "group": "residents", "role": "ordinary", "initial_lean": 0.3},
+    {"id": "a3", "group": "commuters", "role": "leader", "initial_lean": 0.8},
+    {"id": "a4", "group": "commuters", "role": "ordinary", "initial_lean": 0.75},
+    {"id": "a5", "group": "swing", "role": "ordinary", "initial_lean": 0.42},
+    {"id": "a6", "group": "swing", "role": "bridge", "initial_lean": 0.48},
+    {"id": "a7", "group": "swing", "role": "ordinary", "initial_lean": 0.45},
+    {"id": "a8", "group": "swing", "role": "ordinary", "initial_lean": 0.46},
+    {"id": "a9", "group": "swing", "role": "ordinary", "initial_lean": 0.44}
+  ]
+}

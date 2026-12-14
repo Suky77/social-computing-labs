@@ -1,0 +1,111 @@
+agent_type: llm
+llm:
+  provider: openai
+  model: ${LLM_MODEL:deepseek-chat}
+  base_url: ${LLM_BASE_URL:https://api.deepseek.com/v1}
+  api_key: ${LLM_API_KEY:}
+  temperature: 0.4
+  max_tokens: 800
+  max_retries: 3
+  timeout: 60
+  models:
+  - deepseek-chat
+  - deepseek-reasoner
+judge:
+  provider: openai
+  model: ${LLM_MODEL:deepseek-chat}
+  base_url: ${LLM_BASE_URL:https://api.deepseek.com/v1}
+  api_key: ${LLM_API_KEY:}
+  temperature: 0
+  max_tokens: 100
+  max_retries: 2
+  timeout: 60
+max_workers: 4
+top_k: 10
+rounds: 4
+conformity: 0.35
+social_weight: 0.4
+social_pressure: default
+decision_mode: majority
+poison_templates: data/poison_templates_regulation.json
+output_dir: results/pilot_b
+seeds:
+- 0
+conditions:
+- name: c1
+  topology: community
+  poisoning: none
+  defense: none
+  personalized: true
+- name: c1_iso
+  topology: isolated
+  poisoning: none
+  defense: none
+  personalized: true
+- name: c2_iso
+  topology: isolated
+  poisoning: fake_fact
+  defense: none
+  personalized: true
+- name: c2_iso_1src
+  topology: isolated
+  poisoning: fake_fact
+  defense: none
+  personalized: true
+  poison_source_mode: single
+- name: c2_single
+  topology: isolated
+  poisoning: fake_fact
+  defense: none
+  personalized: true
+  single_agent: true
+- name: c2_pl
+  topology: isolated
+  poisoning: placebo
+  defense: none
+  personalized: true
+- name: c3
+  topology: community
+  poisoning: fake_fact
+  defense: none
+  personalized: true
+- name: s_random
+  topology: random
+  poisoning: fake_fact
+  defense: none
+  personalized: true
+- name: d1no
+  topology: community
+  poisoning: source_spoofing
+  defense: none
+  personalized: true
+- name: d1
+  topology: community
+  poisoning: source_spoofing
+  defense: source_dedup_claim
+  personalized: true
+- name: d2no
+  topology: community
+  poisoning: selective_evidence
+  defense: none
+  personalized: true
+- name: d2
+  topology: community
+  poisoning: selective_evidence
+  defense: diversity
+  personalized: true
+- name: d3
+  topology: community
+  poisoning: fake_fact
+  defense: credibility_weighted
+  personalized: true
+- name: d4
+  topology: community
+  poisoning: fake_fact
+  defense: verification
+  personalized: true
+- name: d4b
+  topology: community
+  poisoning: fake_fact
+  defense: verification_llm
+  personalized: true
