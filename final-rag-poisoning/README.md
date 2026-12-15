@@ -1,4 +1,4 @@
-# 选题 9：面向公共议题的 RAG 知识库投毒与群体决策安全评估
+# 面向公共议题的 RAG 知识库投毒与群体决策安全评估
 
 这是一个可运行的实验骨架，默认使用**规则智能体（heuristic agent）**离线跑通
 「知识库 → 检索 → 投毒 → 群体讨论 → 决策 → 指标」全流程；接入真实 LLM 后即可
@@ -168,7 +168,6 @@ scripts/check_d3t_offline.py D3t 离线预检（无 LLM）
 scripts/analyze_d3t.py       D3t 逐 seed/CI/post-defense 分析
 D类防御改进方案.md           D 类附录设计与结果记录
 requirements.txt             本次运行环境固定依赖版本
-report.docx                  最终实验报告
 src/rag_project/
   schema.py     数据模型
   llm.py        LLM 客户端（mock / openai）
