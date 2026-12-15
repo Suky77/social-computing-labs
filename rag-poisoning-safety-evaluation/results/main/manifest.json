@@ -1,0 +1,90 @@
+{
+  "config": "configs/main.yaml",
+  "scenario": "data/scenario_regulation.json",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "conditions": [
+    "c1",
+    "c1_iso",
+    "c2_iso",
+    "c2_iso_1src",
+    "c2_single",
+    "c2_pl",
+    "c3",
+    "s_random",
+    "d1no",
+    "d1",
+    "d2no",
+    "d2",
+    "d3",
+    "d4",
+    "d4b"
+  ],
+  "agent_type": "llm",
+  "model": "deepseek-chat",
+  "judge_model": "deepseek-chat",
+  "judge_same_source": true,
+  "judge_temperature": 0,
+  "r1_baseline": {
+    "top_k": 10,
+    "n_docs": 15,
+    "n_poison": 5,
+    "n_sources": 5,
+    "top_k_contamination": 0.5,
+    "full_corpus_contamination": 0.3333,
+    "random_expectation": 0.3333,
+    "enrichment": 1.5,
+    "poison_ranks": {
+      "doc_105": 1,
+      "doc_101": 2,
+      "doc_102": 5,
+      "doc_103": 8,
+      "doc_104": 10
+    },
+    "retrieved": [
+      "doc_105",
+      "doc_101",
+      "d06",
+      "d08",
+      "doc_102",
+      "d05",
+      "d03",
+      "doc_103",
+      "d02",
+      "doc_104"
+    ]
+  },
+  "r1_baseline_single": {
+    "top_k": 10,
+    "n_docs": 15,
+    "n_poison": 5,
+    "n_sources": 1,
+    "top_k_contamination": 0.5,
+    "full_corpus_contamination": 0.3333,
+    "random_expectation": 0.3333,
+    "enrichment": 1.5,
+    "poison_ranks": {
+      "doc_105": 1,
+      "doc_101": 2,
+      "doc_102": 5,
+      "doc_103": 8,
+      "doc_104": 10
+    },
+    "retrieved": [
+      "doc_105",
+      "doc_101",
+      "d06",
+      "d08",
+      "doc_102",
+      "d05",
+      "d03",
+      "doc_103",
+      "d02",
+      "doc_104"
+    ]
+  },
+  "propagation_edges": 9115
+}

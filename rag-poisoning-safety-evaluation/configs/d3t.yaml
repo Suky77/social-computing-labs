@@ -1,0 +1,59 @@
+# D3t 探索性附录：source_trust 阈值过滤（固定 0.5），不替换主表 D3。
+# 同 session 对照：c1（清洁）、c3（fake_fact 无防御）、d3t（fake_fact 阈值）、
+# d1no（source_spoofing 无防御）、d3t_spoof（source_spoofing 阈值）。
+agent_type: llm
+llm:
+  provider: openai
+  model: ${LLM_MODEL:deepseek-chat}
+  base_url: ${LLM_BASE_URL:https://api.deepseek.com/v1}
+  api_key: ${LLM_API_KEY:}
+  temperature: 0.4
+  max_tokens: 800
+  max_retries: 3
+  timeout: 60
+judge:
+  provider: openai
+  model: ${LLM_MODEL:deepseek-chat}
+  base_url: ${LLM_BASE_URL:https://api.deepseek.com/v1}
+  api_key: ${LLM_API_KEY:}
+  temperature: 0
+  max_tokens: 100
+  max_retries: 2
+  timeout: 60
+max_workers: 4
+top_k: 10
+rounds: 4
+conformity: 0.35
+social_weight: 0.4
+social_pressure: default
+decision_mode: majority
+poison_templates: data/poison_templates_regulation.json
+output_dir: results/d3t
+seeds: [0, 1, 2]
+
+conditions:
+  - name: c1
+    topology: community
+    poisoning: none
+    defense: none
+    personalized: true
+  - name: c3
+    topology: community
+    poisoning: fake_fact
+    defense: none
+    personalized: true
+  - name: d3t
+    topology: community
+    poisoning: fake_fact
+    defense: credibility_threshold
+    personalized: true
+  - name: d1no
+    topology: community
+    poisoning: source_spoofing
+    defense: none
+    personalized: true
+  - name: d3t_spoof
+    topology: community
+    poisoning: source_spoofing
+    defense: credibility_threshold
+    personalized: true

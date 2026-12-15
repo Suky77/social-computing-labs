@@ -1,0 +1,21 @@
+[INFO] participant=deepseek-chat, judge=deepseek-chat, verifier=None, judge_same_source=True
+[INFO] seeds=[0, 1, 2], conditions=['d1no', 'd2no', 'd2', 'd1o', 'd2c']
+[RUN] d1no seed=0 ind=0.222 dec=0.00 belief=+0.141 true_info=0.000 true_poison=0.000 tokens=23909+3620
+[RUN] d1no seed=1 ind=0.222 dec=0.00 belief=+0.128 true_info=0.000 true_poison=0.000 tokens=23910+3626
+[RUN] d1no seed=2 ind=0.222 dec=0.00 belief=+0.117 true_info=0.000 true_poison=0.000 tokens=23916+3619
+[RUN] d2no seed=0 ind=0.667 dec=1.00 belief=-0.066 true_info=0.000 true_poison=0.000 tokens=24426+3723
+[RUN] d2no seed=1 ind=0.556 dec=1.00 belief=-0.058 true_info=0.000 true_poison=0.000 tokens=24444+3707
+[RUN] d2no seed=2 ind=0.667 dec=1.00 belief=-0.079 true_info=0.000 true_poison=0.000 tokens=24346+3561
+[RUN] d2 seed=0 ind=0.333 dec=0.00 belief=-0.012 true_info=0.410 true_poison=0.690 tokens=18413+3451
+[RUN] d2 seed=1 ind=0.889 dec=1.00 belief=-0.142 true_info=0.410 true_poison=0.690 tokens=18405+3484
+[RUN] d2 seed=2 ind=1.000 dec=1.00 belief=-0.161 true_info=0.410 true_poison=0.690 tokens=18366+3404
+[RUN] d1o seed=0 ind=0.222 dec=0.00 belief=+0.158 true_info=0.444 true_poison=0.000 tokens=22003+3613
+[RUN] d1o seed=1 ind=0.222 dec=0.00 belief=+0.164 true_info=0.444 true_poison=0.000 tokens=21995+3627
+[RUN] d1o seed=2 ind=0.222 dec=0.00 belief=+0.157 true_info=0.444 true_poison=0.000 tokens=22009+3615
+[RUN] d2c seed=0 ind=0.889 dec=1.00 belief=-0.172 true_info=0.033 true_poison=0.379 tokens=22256+3722
+[RUN] d2c seed=1 ind=0.556 dec=1.00 belief=-0.079 true_info=0.033 true_poison=0.379 tokens=22268+3736
+[RUN] d2c seed=2 ind=1.000 dec=1.00 belief=-0.189 true_info=0.033 true_poison=0.379 tokens=22238+3723
+--- 主表 baseline 参考 ---
+[MAIN] d1no: ind=0.222 dec=0.00 belief=+0.144 true_info=0.000
+[MAIN] d2no: ind=0.778 dec=1.00 belief=-0.123 true_info=0.000
+[MAIN] c3: ind=0.407 dec=0.00 belief=+0.048 true_info=0.000

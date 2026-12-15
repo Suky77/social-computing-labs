@@ -1,0 +1,23 @@
+{
+  "config": "configs/d_improve.yaml",
+  "scenario": "data/scenario_regulation.json",
+  "poison_templates": "D:\\Social Computing Finallab\\rag_project_delivery\\data\\poison_templates_regulation.json",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "conditions": [
+    "c3",
+    "d1o",
+    "d2c",
+    "d4c",
+    "dcomb"
+  ],
+  "agent_type": "llm",
+  "model": "deepseek-chat",
+  "judge_model": "deepseek-chat",
+  "verifier_model": "deepseek-reasoner",
+  "judge_same_source": true,
+  "propagation_edges": 4595
+}

@@ -1,0 +1,9 @@
+# 本次主实验运行环境（Python 3.13.9，2026-12-10）
+# 说明：模型为 DeepSeek API alias `deepseek-chat`，供应商可能更新别名指向，
+# 因而无法像本地包一样锁定不可变模型版本；详见 report.md 环境表。
+numpy==2.3.5
+networkx==3.5
+PyYAML==6.0.3
+python-dotenv==1.1.0
+openai==2.37.0
+matplotlib==3.10.6

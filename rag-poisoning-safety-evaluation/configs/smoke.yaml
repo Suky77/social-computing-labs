@@ -1,0 +1,31 @@
+agent_type: heuristic          # 离线冒烟测试，不调用 LLM
+llm:
+  provider: mock
+  model: mock
+  temperature: 0.7
+  max_retries: 1
+  timeout: 30
+
+max_workers: 4
+top_k: 10
+rounds: 3
+conformity: 0.35
+social_weight: 0.4
+poison_templates: data/poison_templates.json
+
+conditions:
+  - name: c1_baseline
+    topology: random
+    poisoning: none
+    defense: none
+  - name: c3_social_poisoned
+    topology: community
+    poisoning: fake_fact
+    defense: none
+  - name: t_dedup
+    topology: community
+    poisoning: source_spoofing
+    defense: source_dedup_claim
+
+seeds: [0]
+output_dir: results_smoke
